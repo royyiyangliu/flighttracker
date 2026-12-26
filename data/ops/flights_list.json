@@ -237,7 +237,7 @@
     "dep": "HKG",
     "arr": "PVG",
     "dep_time": "12:30",
-    "arr_time": "14:55"
+    "arr_time": "15:00"
   },
   {
     "airline": "MU",
@@ -333,7 +333,7 @@
     "dep": "PEK",
     "arr": "PVG",
     "dep_time": "19:30",
-    "arr_time": "22:00"
+    "arr_time": "21:55"
   },
   {
     "airline": "MU",
@@ -484,7 +484,7 @@
     "flight_num": "5130",
     "dep": "PKX",
     "arr": "PVG",
-    "dep_time": "19:30",
+    "dep_time": "19:45",
     "arr_time": "21:40"
   },
   {
@@ -620,7 +620,7 @@
     "flight_num": "5329",
     "dep": "PVG",
     "arr": "CAN",
-    "dep_time": "13:35",
+    "dep_time": "13:30",
     "arr_time": "16:15"
   },
   {
@@ -668,7 +668,7 @@
     "flight_num": "509",
     "dep": "PVG",
     "arr": "HKG",
-    "dep_time": "13:35",
+    "dep_time": "13:25",
     "arr_time": "16:20"
   },
   {
@@ -756,7 +756,7 @@
     "flight_num": "5129",
     "dep": "PVG",
     "arr": "PKX",
-    "dep_time": "09:00",
+    "dep_time": "09:15",
     "arr_time": "11:25"
   },
   {
@@ -1173,7 +1173,7 @@
     "dep": "SHA",
     "arr": "PKX",
     "dep_time": "17:10",
-    "arr_time": "19:25"
+    "arr_time": "19:30"
   },
   {
     "airline": "MU",
